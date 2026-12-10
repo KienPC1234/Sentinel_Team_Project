@@ -277,3 +277,4 @@ backend/vector_store
 .DS_Store
 Thumbs.db
 desktop.ini
+*.orig
